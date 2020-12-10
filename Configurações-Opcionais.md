@@ -85,7 +85,7 @@ xserver-command=X -s 0 -dpms
 Edite sendo root o arquivo lightdm.conf caso contrario ele nao vai aceitar as mudanças.
 
 ***
-Para desabilitar o screensaver dentro da maquina virtual:
+## Para desabilitar o screensaver dentro da maquina virtual:
 
 The easiest way is to add the parameter consoleblank=0 to your kernel command-line at boot-time.
 
@@ -96,7 +96,7 @@ GRUB_CMDLINE_LINUX_DEFAULT="quiet splash consoleblank=0"
 Then run sudo update-grub, and reboot.
 
 ***
-Para deixar o grub iniciar o sistema automaticamente
+## Para deixar o grub iniciar o sistema automaticamente
 
 Precisamos acessa-lo com um editor de texto como super usuário. Neste exemplo vou utilizar o Gedit para editar o arquivo do grub.
 
@@ -123,12 +123,12 @@ Agora utilize o menu do Gedit e salve a alteração. Feito isso, volte para o te
 Está feito, inicialize o sistema e veja a alteração.
 
 ***
-Para colocar um script para rodar assim que o sistema é iniciado.
+## Para colocar um script para rodar assim que o sistema é iniciado.
 
 Caso queira colocar o script para iniciar automaticamente assim que o sistema começar a subir edite o arquivo /etc/profile, adicione o caminho do script no inicio deste arquivo
 
 ***
-Para logar automaticamente na maquina virtual
+## Para logar automaticamente na maquina virtual
 acesse este arquivo
 etc/systemd/system/getty.target.wants/getty@tty1.service
 
@@ -149,7 +149,7 @@ Para conferir se a porta 9055 (porta usada para este projeto) está online use o
 E para verficar se a porta TCP esta funcionando use o comando -zvv e a porta
 
 ***
-#Creditos ao novaspirit https://github.com/novaspirit/rpi_zram
+## Creditos ao novaspirit https://github.com/novaspirit/rpi_zram
 # rpi_zram
 script to enable zram for raspberry pi
 
