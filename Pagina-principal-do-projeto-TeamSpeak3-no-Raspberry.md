@@ -1,1 +1,0 @@
-Aqui vou tentar organizar as informações relevantes em relação ao projeto
