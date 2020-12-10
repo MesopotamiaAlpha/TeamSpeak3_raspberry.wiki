@@ -1,5 +1,6 @@
 ## Configuração que gostei do Conkyrc
 background yes
+
 use_xft yes
 xftfont 123:size=8
 xftalpha 0.1
